@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>年末年始に広告は停止すべきか？30社以上の実データから導いた結論｜株式会社Moderate</title>
+    <meta name="description" content="年末年始の広告運用について、30社以上のクライアントデータと12年の広告運用経験から導いた結論をお伝えします。Google広告・Meta広告の年末年始対策も解説。">
+    <meta name="author" content="鎌田亮治">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- SEO構造化データ -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Article",
+        "headline": "年末年始に広告は停止すべきか？30社以上の実データから導いた結論",
+        "author": {
+            "@type": "Person",
+            "name": "鎌田亮治",
+            "jobTitle": "Webマーケティングコンサルタント",
+            "worksFor": {
+                "@type": "Organization",
+                "name": "株式会社Moderate"
+            }
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "株式会社Moderate"
+        },
+        "datePublished": "2024-12-24",
+        "dateModified": "2024-12-24"
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #333;
+            background-color: #fff;
+            line-height: 1.9;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header - シンプル白背景 */
+        .header {
+            padding: 60px 20px 40px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header-inner {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .category {
+            display: inline-block;
+            font-size: 12px;
+            color: #666;
+            border: 1px solid #ddd;
+            padding: 4px 12px;
+            border-radius: 3px;
+            margin-bottom: 20px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            line-height: 1.5;
+            color: #111;
+            margin-bottom: 24px;
+        }
+
+        .header-meta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .publish-date {
+            color: #999;
+        }
+
+        /* Author Box */
+        .author-box {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 24px;
+            background: #fafafa;
+            border-radius: 4px;
+            margin: 40px 0;
+        }
+
+        .author-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .author-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-info h3 {
+            font-size: 15px;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .author-info .company {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .author-info .bio {
+            font-size: 13px;
+            color: #555;
+            line-height: 1.7;
+        }
+
+        /* TOC - シンプル */
+        .toc {
+            background: #fafafa;
+            padding: 24px 28px;
+            margin: 40px 0;
+            border-radius: 4px;
+        }
+
+        .toc-title {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: #333;
+        }
+
+        .toc ol {
+            list-style: decimal;
+            padding-left: 20px;
+        }
+
+        .toc li {
+            padding: 6px 0;
+            font-size: 14px;
+        }
+
+        .toc a {
+            color: #333;
+            text-decoration: none;
+        }
+
+        .toc a:hover {
+            text-decoration: underline;
+        }
+
+        /* Article */
+        article {
+            padding: 20px 0 60px;
+        }
+
+        /* 見出し - シンプル */
+        h2 {
+            font-size: 22px;
+            font-weight: 700;
+            margin: 56px 0 24px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #111;
+            color: #111;
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin: 40px 0 16px;
+            color: #111;
+        }
+
+        h4 {
+            font-size: 16px;
+            font-weight: 700;
+            margin: 32px 0 12px;
+            color: #333;
+        }
+
+        p {
+            margin-bottom: 24px;
+            color: #333;
+        }
+
+        /* リスト */
+        ul, ol {
+            margin: 0 0 24px 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* 強調 */
+        strong {
+            font-weight: 700;
+        }
+
+        /* ボックス - シンプルな枠線のみ */
+        .box {
+            border: 1px solid #ddd;
+            padding: 20px 24px;
+            margin: 24px 0;
+            border-radius: 4px;
+        }
+
+        .box.highlight {
+            background: #fafafa;
+        }
+
+        .box.important {
+            border-left: 3px solid #333;
+        }
+
+        .box.warning {
+            border-left: 3px solid #e74c3c;
+        }
+
+        .box-title {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: #333;
+        }
+
+        .box p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* 結論ボックス */
+        .conclusion-box {
+            display: flex;
+            gap: 16px;
+            margin: 24px 0;
+        }
+
+        @media (max-width: 600px) {
+            .conclusion-box {
+                flex-direction: column;
+            }
+        }
+
+        .conclusion-item {
+            flex: 1;
+            padding: 20px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .conclusion-item .label {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .conclusion-item .value {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .conclusion-item.continue {
+            border-color: #27ae60;
+            background: #f8fdf9;
+        }
+
+        .conclusion-item.stop {
+            border-color: #999;
+            background: #fafafa;
+        }
+
+        /* 画像 */
+        .image-container {
+            margin: 32px 0;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+
+        .image-caption {
+            font-size: 13px;
+            color: #888;
+            text-align: center;
+            margin-top: 8px;
+        }
+
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 16px;
+            margin: 32px 0;
+        }
+
+        @media (max-width: 600px) {
+            .image-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .image-grid img {
+            width: 100%;
+            height: auto;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+
+        /* テーブル */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            font-size: 15px;
+        }
+
+        th, td {
+            padding: 12px 16px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background: #fafafa;
+            font-weight: 700;
+        }
+
+        /* ケーススタディ */
+        .case-study {
+            border: 1px solid #ddd;
+            padding: 24px;
+            margin: 24px 0;
+            border-radius: 4px;
+        }
+
+        .case-study h4 {
+            margin-top: 0;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .case-study .result-tag {
+            font-size: 12px;
+            padding: 4px 10px;
+            border-radius: 3px;
+            font-weight: 500;
+        }
+
+        .case-study .result-tag.success {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        .case-study .result-tag.stop {
+            background: #fafafa;
+            color: #666;
+        }
+
+        /* チェックリスト */
+        .checklist {
+            background: #fafafa;
+            padding: 24px;
+            margin: 24px 0;
+            border-radius: 4px;
+        }
+
+        .checklist h4 {
+            margin-top: 0;
+            font-size: 15px;
+        }
+
+        .checklist ul {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .checklist li {
+            padding: 6px 0 6px 24px;
+            position: relative;
+        }
+
+        .checklist li::before {
+            content: "□";
+            position: absolute;
+            left: 0;
+            color: #888;
+        }
+
+        /* フッター */
+        footer {
+            border-top: 1px solid #eee;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 8px;
+        }
+
+        /* レスポンシブ */
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 22px;
+            }
+
+            h2 {
+                font-size: 19px;
+            }
+
+            h3 {
+                font-size: 17px;
+            }
+
+            .author-box {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <span class="category">広告運用</span>
+            <h1>年末年始に広告は停止すべきか？<br>30社以上の実データから導いた結論</h1>
+            <div class="header-meta">
+                <span class="publish-date">2024.12.24</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- 著者情報 -->
+        <div class="author-box">
+            <div class="author-avatar">
+                <img src="images/author.png" alt="鎌田亮治">
+            </div>
+            <div class="author-info">
+                <h3>鎌田 亮治</h3>
+                <p class="company">株式会社Moderate 代表</p>
+                <p class="bio">Webマーケティング歴12年。実店舗（整体院・整骨院・鍼灸院・美容サロン・パーソナルジムなど）の広告運用を専門とし、30店舗中26店舗でパフォーマンス改善を達成。Google広告・Meta広告・Yahoo広告・YouTube広告など幅広い媒体に対応。SEO対策、LP制作、コピーライティングも手がける。</p>
+            </div>
+        </div>
+
+        <!-- 目次 -->
+        <nav class="toc">
+            <p class="toc-title">目次</p>
+            <ol>
+                <li><a href="#conclusion">結論：基本は「止めない」が正解</a></li>
+                <li><a href="#why-continue">なぜ「止めない」が正解なのか？</a></li>
+                <li><a href="#stop-case">停止すべきケース</a></li>
+                <li><a href="#reasons">配信継続をおすすめする5つの理由</a></li>
+                <li><a href="#technique">年末年始だからこそ効果を上げるテクニック</a></li>
+                <li><a href="#diet">1月は「美容・ダイエット」の書き入れ時</a></li>
+                <li><a href="#case-study">実際のデータ検証（ケーススタディ）</a></li>
+                <li><a href="#checklist">年末年始チェックリスト</a></li>
+                <li><a href="#summary">まとめ</a></li>
+            </ol>
+        </nav>
+
+        <article>
+            <div class="box highlight">
+                <p>貴社では年末年始の広告を配信するかどうか決めましたか？</p>
+                <p>毎年やってくるこの疑問。ネット上の記事では分からない、<strong>弊社30社以上のクライアントデータ</strong>と、<strong>12年の広告運用経験</strong>から導いた結論をお伝えします。</p>
+            </div>
+
+            <section id="conclusion">
+                <h2>結論：基本は「止めない」が正解</h2>
+
+                <h3>データから導いた判断基準</h3>
+
+                <div class="conclusion-box">
+                    <div class="conclusion-item continue">
+                        <div class="label">休暇が1週間「以内」</div>
+                        <div class="value">→ 配信継続</div>
+                    </div>
+                    <div class="conclusion-item stop">
+                        <div class="label">休暇が1週間「以上」</div>
+                        <div class="value">→ 停止を検討</div>
+                    </div>
+                </div>
+
+                <p>ただし、すべての業種で当てはまるわけではありません。以下の<strong>5つの要素</strong>で自社に最適な判断をしてください。</p>
+
+                <ol>
+                    <li><strong>商材・サービスの緊急性</strong>（今すぐ必要か？）</li>
+                    <li><strong>事前予約のリードタイム</strong>（予約はどれくらい先まで入るか？）</li>
+                    <li><strong>地域特性</strong>（帰省で人が減るか、増えるか？）</li>
+                    <li><strong>休暇日数</strong>（休みの長さ）</li>
+                    <li><strong>予約対応の可否</strong>（休業中の対応フロー）</li>
+                </ol>
+
+            </section>
+
+            <section id="why-continue">
+                <h2>なぜ「止めない」が正解なのか？</h2>
+
+                <h3>患者さん・顧客は暇している</h3>
+                <p>年末年始は顧客側の時間がたっぷりあります。</p>
+
+                <ul>
+                    <li><strong>暇だからお店探しをする</strong></li>
+                    <li><strong>暇だからSNS（Instagram、Facebook、YouTube）をよく見る</strong></li>
+                    <li><strong>比較検討して、年明けに行く</strong></li>
+                </ul>
+
+                <div class="box warning">
+                    <p class="box-title">注意</p>
+                    <p>広告を止めると、この<strong>絶好の比較検討タイミングで候補から外れてしまう</strong>のです。</p>
+                </div>
+
+                <h3>広告を止めると年始のスタートダッシュに失敗する</h3>
+                <p>「休んでる間は問い合わせが来てもしょうがない」——この考え方は危険です。</p>
+                <p>患者さんは年末年始に比較検討し、年明けの予約先を決めています。この期間に広告を止めると、<strong>来年のスタートダッシュで大きく損をします</strong>。</p>
+            </section>
+
+            <section id="stop-case">
+                <h2>停止すべきケース：緊急性が高い商材</h2>
+
+                <div class="box warning">
+                    <p class="box-title">停止推奨</p>
+                    <p>「鍵開け」「水道トラブル」「ぎっくり腰」など、<strong>「今すぐ」対応が必要なサービス</strong>で、休業中に対応できないなら広告は停止すべきです。</p>
+                    <p>クリックされても対応できなければ、無駄なコスト（機会損失ではなく損失）になります。</p>
+                </div>
+            </section>
+
+            <section id="reasons">
+                <h2>配信継続をおすすめする5つの理由</h2>
+
+                <h3>1. 検索行動が減り、広告費は上がらない</h3>
+                <p>年末年始は検索ボリューム自体が減少傾向にあります。広告はクリック課金が多いため、「検索されない → クリックされない → 広告費が発生しない」となり、無駄な出費は抑えられます。</p>
+
+                <div class="image-grid">
+                    <img src="images/trend-01.png" alt="年末年始の検索トレンド">
+                    <img src="images/trend-03.png" alt="年末年始の検索トレンド">
+                </div>
+
+                <div class="image-grid">
+                    <img src="images/trend-02.png" alt="年末年始の検索トレンド">
+                    <img src="images/trend-04.png" alt="年末年始の検索トレンド">
+                </div>
+
+                <h3>2. 機械学習を止めない</h3>
+                <p>GoogleやMetaの広告アルゴリズムは、継続的な配信データで学習しています。数日間の停止でも、再開時に学習がリセットされ（初動の不安定化）、<strong>元のパフォーマンスに戻るのに時間がかかるリスク</strong>があります。</p>
+
+                <h3>3. 機会損失を防ぐ（競合が減るチャンス）</h3>
+                <p>多くの競合が広告を停止するため、入札競争が緩和される可能性があります。<strong>「競合がいない間に見込み客を刈り取る」</strong>チャンスとも言えます。</p>
+
+                <h3>4. 顧客の可処分時間が増える</h3>
+                <p>年末年始は顧客がSNSやネット検索に費やす時間が増えます。広告効果が高まりやすい時期なのです。</p>
+
+                <h3>5. 予約対応は工夫次第でできる</h3>
+                <ul>
+                    <li><strong>ネット予約システム</strong>を入れているなら、24時間予約受付可能</li>
+                    <li><strong>電話転送設定</strong>で携帯に転送し、電話だけは取る</li>
+                    <li><strong>LINEメッセージ</strong>はリアルタイムでなくても折り返し可能</li>
+                </ul>
+            </section>
+
+            <section id="technique">
+                <h2>年末年始だからこそ効果を上げるテクニック</h2>
+
+                <div class="box important">
+                    <p class="box-title">重要</p>
+                    <p>以下のテクニックは<strong>年末年始も営業している場合</strong>に有効です。営業していない期間については、営業再開日をアピールする形で活用してください。</p>
+                </div>
+
+                <h3>1. 特定の検索キーワードを狙う（年末年始営業している場合）</h3>
+                <p>大型連休には必ず特定の検索キーワードが増えます。<strong>年末年始も営業している先生</strong>は、これらのキーワードでSEO上位表示を狙いましょう。</p>
+
+                <ul>
+                    <li>「年末年始 整体」</li>
+                    <li>「池袋 整体 2025 年末年始 営業」</li>
+                    <li>「正月 やってる 整骨院」</li>
+                </ul>
+
+                <h3>2. Google広告の広告文を変更（年末年始営業している場合）</h3>
+                <p><strong>年末年始も営業している場合</strong>は、広告文に以下を入れるとクリック率が上がります。</p>
+
+                <ul>
+                    <li>「年末年始も営業」</li>
+                    <li>「30日まで営業」「31日まで営業」</li>
+                    <li>「1月2日から営業」「元旦も営業中」</li>
+                </ul>
+
+                <h3>3. Meta広告のクリエイティブを年末年始用に変更</h3>
+                <p>画像・動画を年末年始専用に変えて、営業日程を明記しておきましょう。</p>
+
+                <h3>4. Googleビジネスプロフィールの設定（超重要・全員必須）</h3>
+
+                <div class="box warning">
+                    <p class="box-title">必須対応</p>
+                    <p><strong>年末年始の営業時間を個別設定しないと、MEO順位が下がります。</strong></p>
+                    <p>Googleは年末年始が通常営業でないことを把握しているため、個別設定していない店舗は「怖くて表示できない」状態になります。</p>
+                </div>
+
+                <p>設定していないと、以下の時期にMEO順位が下がります。</p>
+                <ul>
+                    <li>年末年始期間</li>
+                    <li>正月1月前半</li>
+                </ul>
+
+                <h3>5. Googleビジネスプロフィールの投稿機能を活用</h3>
+                <p>年末年始の営業情報を投稿しておきましょう。</p>
+
+                <h3>6. ブログで年末年始の営業記事を書く</h3>
+                <p>「2025年年末は何日まで営業」「2026年始は1月何日から営業開始」という記事を書くと、Googleが拾って上位表示してくれます。</p>
+            </section>
+
+            <section id="diet">
+                <h2>1月は「美容・ダイエット」の書き入れ時</h2>
+
+                <p>「今年は何か変えたい」——そんなモチベーションが1月はピークに高まります。</p>
+
+                <div class="image-grid">
+                    <img src="images/trend-diet-01.png" alt="ダイエット検索トレンド">
+                    <img src="images/trend-diet-02.png" alt="ダイエット検索トレンド">
+                </div>
+
+                <ul>
+                    <li>「今年こそは痩せたい」</li>
+                    <li>「今年こそは姿勢を改善したい」</li>
+                    <li>「今年こそはきれいになりたい」</li>
+                </ul>
+
+                <p>Googleトレンドでも1月はこれらの検索数が伸びます。このタイミングでキャンペーンを仕掛けるのは非常に有効です。</p>
+            </section>
+
+            <section id="case-study">
+                <h2>実際のデータ検証（ケーススタディ）</h2>
+
+                <p>過去のクライアント実績から、休暇パターン別のデータを公開します。</p>
+
+                <div class="case-study">
+                    <h4>ケースA：年末年始休暇 4日間（12/31〜1/3）<span class="result-tag success">配信継続で成功</span></h4>
+                    <p>広告費は約2.5万円。回数券が3件売れ、<strong>13万円の売上</strong>を確保できました。</p>
+                    <div class="image-grid">
+                        <img src="images/case-a-1.png" alt="ケースA データ">
+                        <img src="images/case-a-2.png" alt="ケースA データ">
+                    </div>
+                    <div class="image-container">
+                        <img src="images/case-a-3.png" alt="ケースA データ">
+                    </div>
+                </div>
+
+                <div class="case-study">
+                    <h4>ケースB：年末年始休暇 7日間（12/30〜1/5）<span class="result-tag stop">広告停止</span></h4>
+                    <p>期間が長いため停止しました。再開後（1/6〜7）にCPAが一時的に高騰しましたが、許容範囲内でした。</p>
+                    <div class="image-container">
+                        <img src="images/case-b.png" alt="ケースB データ">
+                    </div>
+                </div>
+
+                <div class="case-study">
+                    <h4>ケースC：休みなし<span class="result-tag success">通常通り獲得</span></h4>
+                    <p>休みなしで営業した場合、当然ながら<strong>コンバージョン15件</strong>を獲得できています。</p>
+                    <div class="image-grid">
+                        <img src="images/case-c-1.png" alt="ケースC データ">
+                        <img src="images/case-c-2.png" alt="ケースC データ">
+                    </div>
+                </div>
+            </section>
+
+            <section id="checklist">
+                <h2>年末年始チェックリスト</h2>
+
+                <div class="checklist">
+                    <h4>全員必須</h4>
+                    <ul>
+                        <li>広告は継続する（Google広告・Meta広告ともに止めない）</li>
+                        <li>Googleビジネスプロフィールの年末年始営業時間を個別設定</li>
+                        <li>Googleビジネスプロフィールに年末年始の営業情報を投稿</li>
+                    </ul>
+                </div>
+
+                <div class="checklist">
+                    <h4>年末年始も営業する場合</h4>
+                    <ul>
+                        <li>Google広告の広告文に「年末年始も営業」「◯日まで営業」を明記</li>
+                        <li>Meta広告のクリエイティブを年末年始用に差し替え</li>
+                        <li>ブログに年末年始の営業日程記事を公開</li>
+                        <li>「年末年始 整体」などのキーワードでSEO対策</li>
+                    </ul>
+                </div>
+
+                <div class="checklist">
+                    <h4>休業中の対応</h4>
+                    <ul>
+                        <li>電話転送設定（携帯に転送）</li>
+                        <li>ネット予約システムで24時間予約受付</li>
+                        <li>LINEメッセージへの折り返し対応</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="summary">
+                <h2>まとめ</h2>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>条件</th>
+                            <th>判断</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>休暇1週間以内</td>
+                            <td><strong>配信継続</strong>（推奨）</td>
+                        </tr>
+                        <tr>
+                            <td>休暇1週間以上</td>
+                            <td>停止を検討</td>
+                        </tr>
+                        <tr>
+                            <td>緊急性の高いビジネス</td>
+                            <td>停止</td>
+                        </tr>
+                        <tr>
+                            <td>事前予約が入るビジネス</td>
+                            <td><strong>配信継続</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="box highlight">
+                    <p class="box-title">結論</p>
+                    <p>迷ったら<strong>「休暇が1週間以内なら配信継続」</strong>を基本路線としつつ、緊急性の高いビジネスだけは停止する、という判断がおすすめです。</p>
+                    <p><strong>年末年始は顧客が暇で比較検討している絶好のタイミング。ライバルが減る今こそ、広告を継続して2026年のスタートダッシュを切りましょう。</strong></p>
+                </div>
+            </section>
+        </article>
+    </div>
+
+    <footer>
+        <div class="container">
+            <img src="images/logo.jpeg" alt="Moderate" style="width: 120px; margin-bottom: 16px;">
+            <p>株式会社Moderate</p>
+            <p>© 2024 Moderate Inc.</p>
+        </div>
+    </footer>
+</body>
+</html>
